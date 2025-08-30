@@ -1,0 +1,107 @@
+body {
+    font-family: "Garamond";
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+  }
+  
+  header {
+    background-color: #55ad9b;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+  }
+  
+  main {
+    padding: 2rem;
+  }
+  
+  h1, h2 {
+    margin: 0 0 1rem;
+  }
+  
+  /* Form Styles */
+  form {
+    background-color: #f1f8e8;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+  }
+  
+  form div {
+    margin-bottom: 1rem;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  
+  input[type="text"],
+  input[type="number"],
+  button {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+  }
+  
+  input[type="checkbox"] {
+    transform: scale(1.5);
+  }
+  
+  button {
+    background-color: #95d2b3;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #95d2b3;
+  }
+  
+  button:focus {
+    outline: none;
+  }
+  
+  /* Book List Styles */
+  #incompleteBookList, #completeBookList {
+    background-color: #ffffff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+  }
+  
+  [data-testid="bookItem"] {
+    border-bottom: 1px solid #ddd;
+    padding: 1rem 0;
+  }
+  
+  [data-testid="bookItem"]:last-child {
+    border-bottom: none;
+  }
+  
+  [data-testid="bookItemTitle"] {
+    font-size: 1.2rem;
+    margin: 0 0 0.5rem;
+  }
+  
+  [data-testid="bookItemAuthor"], [data-testid="bookItemYear"] {
+    margin: 0 0 0.5rem;
+  }
+  
+  [data-testid="bookItem"] button {
+    margin-right: 0.5rem;
+    background-color: #95d2b3;
+    color: white;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 4px;
+  }
+  
+  [data-testid="bookItem"] button:hover {
+    background-color: #95d2b3;
+  }
